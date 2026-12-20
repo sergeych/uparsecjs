@@ -80,4 +80,4 @@ This library also contains all-purpose or specialized library functions, notably
 
 ## License 
 
-MIT, see the repository.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
